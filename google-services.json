@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "784037874939",
+    "project_id": "sust-d961d",
+    "storage_bucket": "sust-d961d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:784037874939:android:0e29b76738da355de1f45e",
+        "android_client_info": {
+          "package_name": "com.mercasust.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCp4JIwubaVDQ2Bo3r4qfwXGgcApLv4gJA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
