@@ -9,12 +9,12 @@ import ConfigButton from './Botao';
 
 
 export default function ButtonsRow() {
-  // array de botões: pode ser emoji ou componentes React
+  
   const buttons = [
     <Text style={styles.circleIcon}>🌱</Text>,
     <Text style={styles.circleIcon}>i</Text>,
-    <SobreButton />,      // seu componente pronto de "Sobre"
-    <ConfigButton />,     // seu componente pronto de "Config"
+    <SobreButton />,     
+    <ConfigButton />,    
   ];
 
   return (
